@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ggcb"
+version = "0.1.0"
+description = "Genesse Contextual Bio – contextual genealogical biography system"
+authors = [
+  { name = "Gerard Genesse", email = "gerardgenesse@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "pandas",
+  "requests",
+  "lxml",
+  "pytest",
+  "black"
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py314"]
+
+[project.scripts]
+ggcb = "ggcb.main:main"
+
